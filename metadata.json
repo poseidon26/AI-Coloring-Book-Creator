@@ -1,0 +1,5 @@
+{
+  "name": "AI Coloring Book Creator",
+  "description": "Generate personalized, printable coloring books for children. Provide a theme and a name to create a custom PDF coloring book with five unique pages and a special cover, all powered by AI.",
+  "requestFramePermissions": []
+}
